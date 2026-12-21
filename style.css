@@ -76,3 +76,24 @@ footer{border-top:1px solid #c3a4db22;padding:22px 25px;display:flex;justify-con
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:600px){.topbar{padding:18px 17px}.music-pill{font-size:9px;padding:9px 11px}.hero{min-height:92svh}.gift-wrap{margin-top:34px}.content-section{padding:75px 18px}.letter-card{padding:28px 23px}.letter-top{font-size:7px}.letter-body{font-size:16px}.portrait-panel{min-height:430px;background-position:58% center}.portrait-copy{padding:28px 23px}.video-frame{padding:7px}.video-placeholder{inset:7px}.video-placeholder strong{font-size:21px}footer{flex-wrap:wrap;justify-content:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* FIX: Christmas letter paragraph spacing */
+
+.letter-body {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  justify-content: initial !important;
+  align-content: initial !important;
+  gap: 0 !important;
+  line-height: 1.8 !important;
+}
+
+.letter-body p {
+  display: block !important;
+  margin-top: 0 !important;
+  margin-bottom: 20px !important;
+  padding: 0 !important;
+  line-height: 1.8 !important;
+}
